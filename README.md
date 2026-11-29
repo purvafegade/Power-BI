@@ -66,6 +66,15 @@ The HR Analytics & Employee Attrition Analysis project uses an HR dataset contai
 3. Job Role
 4. Education Level
 
+### **Interactive Features**
+
+- **Drill-Down Analysis** — Department to Job Role to Employee Details
+
+<img width="1455" height="805" alt="Screenshot 2026-11-29 181013" src="https://github.com/user-attachments/assets/0cfebaf2-d407-445e-a067-6fa719016c9c" />
+
+
+
+
 **Purpose:** Understand the overall workforce by analyzing total employees, active employees, attrition rate, department distribution, gender distribution, and job roles.
 
 ## Page 2 – Employee Performance & Satisfaction
@@ -87,6 +96,15 @@ The HR Analytics & Employee Attrition Analysis project uses an HR dataset contai
 1. Department
 2. Job Role
 3. Education Level
+
+### **Interactive Features**
+
+- **Bookmarks** — Switch between Employee Distribution and Employee Attrition Analysis
+
+
+
+<img width="1462" height="795" alt="Screenshot 2026-11-29 181030" src="https://github.com/user-attachments/assets/37e89895-d8fe-4cad-81ae-e1722ee0afb5" />
+
 
 **Purpose**: Evaluate employee performance and workplace satisfaction by analyzing performance ratings, job satisfaction, environment satisfaction, and department-wise performance.
 
@@ -111,7 +129,48 @@ The HR Analytics & Employee Attrition Analysis project uses an HR dataset contai
 
 1. Department
 2. Gender
-3. Job Role
-4. Education Level
+
+### **Drill-Through Analysis**
+
+- **Department & Job Role – Wise Employee Distribution**
+- **Job Role & Job Satisfaction – Wise Employee Satisfaction**
+- **Gender & Job Role – Wise Employee Attrition**
+
 
 **Purpose:** Understand employee turnover by analyzing employees who left, attrition rate, age groups, gender, departments, job roles, and education levels.
+
+<img width="1458" height="802" alt="Screenshot 2026-11-29 181042" src="https://github.com/user-attachments/assets/32e4b414-f80c-458d-9f9e-264eb0f3e20a" />
+
+
+## Tools & Technologies
+**Power BI** — Dashboard development and data visualization
+
+**Power Query**— Data cleaning and transformation
+
+**DAX** — Measures, KPIs, and analytical calculations
+
+
+
+## Key Power BI Features
+
+Interactive Slicers and Filters
+
+Drill-Down
+
+Drill-Through
+
+Bookmarks
+
+Tooltips
+
+KPI Cards
+
+Data Modeling and Visualizations
+
+
+
+
+
+
+
+
